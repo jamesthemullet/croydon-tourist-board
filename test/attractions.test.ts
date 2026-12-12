@@ -12,7 +12,7 @@ if (!frontmatterMatch) {
 }
 const frontmatter = frontmatterMatch[1];
 const attractionBlocks =
-	frontmatter.match(/\{[^{}]*href:\s*'[^']+'[^{}]*\}/g) ?? [];
+	frontmatter.match(/\{[^{}]*href:\s*["'][^"']+["'][^{}]*\}/g) ?? [];
 
 describe("homepage attractions list", () => {
 	it("defines at least one attraction", () => {
@@ -21,7 +21,7 @@ describe("homepage attractions list", () => {
 
 	it("every internal attraction href resolves to a page file under src/pages/attractions", () => {
 		for (const block of attractionBlocks) {
-			const href = block.match(/href:\s*'([^']+)'/)?.[1];
+			const href = block.match(/href:\s*["']([^"']+)["']/)?.[1];
 			const isExternal = /external:\s*true/.test(block);
 
 			expect(href).toBeTruthy();
