@@ -20,6 +20,8 @@ jobs:
 
       - run: yarn lint
 
+      - run: yarn ts-check
+
   tests:
     runs-on: ubuntu-latest
     steps:
