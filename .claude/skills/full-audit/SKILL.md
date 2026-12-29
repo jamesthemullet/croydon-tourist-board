@@ -1,14 +1,14 @@
 ---
 name: full-audit
-description: Run a full audit of the Croydon Tourist Board site (Astro static site on Vercel) covering test coverage (unit + e2e gaps), accessibility, performance, SEO, responsive/UX, security, content/roadmap alignment, and code quality (strict typing, duplication, bad patterns, dead code). Appends new findings to a persistent AUDIT.md checklist in the repo (existing checked-off items are preserved). Use when the user asks to audit, review the health of, or find improvements for the whole site — not for reviewing a single PR/diff (use /code-review for that).
+description: Run a full audit of the Croydon Tourist Board site (Astro static site on Cloudflare Workers) covering test coverage (unit + e2e gaps), accessibility, performance, SEO, responsive/UX, security, content/roadmap alignment, and code quality (strict typing, duplication, bad patterns, dead code). Appends new findings to a persistent AUDIT.md checklist in the repo (existing checked-off items are preserved). Use when the user asks to audit, review the health of, or find improvements for the whole site — not for reviewing a single PR/diff (use /code-review for that).
 ---
 
 # Full site audit
 
 Produces a holistic health report for the Croydon Tourist Board site: a single Astro (v7,
-TypeScript "strict" tsconfig) static site deployed to Vercel (`@astrojs/vercel` adapter,
-`site: https://croydontouristboard.co.uk`, sitemap via `@astrojs/sitemap`, Vercel Web Analytics
-enabled). There is no backend — every page is static/server-rendered content, no auth, no
+TypeScript "strict" tsconfig) static site deployed to Cloudflare Workers as static assets
+(`wrangler.jsonc`, no adapter; `site: https://croydontouristboard.co.uk`, sitemap via
+`@astrojs/sitemap`). There is no backend — every page is static/server-rendered content, no auth, no
 database, no API routes as of this writing (re-verify, don't assume). This is NOT a PR/diff
 review — lint (`biome check`) and type-check (`astro check`) are already enforced as quality
 gates, so **do not re-check whether the app lints/type-checks/builds — that's not this skill's
@@ -29,7 +29,7 @@ one-off report — it's a living checklist that accumulates across runs. Each ru
 never replaces:
 
 - `AUDIT.md` has one `## <n>. <Category>` section per category below, in the same order, each
-  containing a flat markdown checklist (`- [ ] finding text (found: YYYY-MM-DD)`).
+  containing a flat markdown checklist (`- [ ] **[severity]** finding text (found: YYYY-MM-DD)`).
 - **Before writing anything**, read the current `AUDIT.md` in full (create it from the template
   below if it doesn't exist yet).
 - For each category, compare this run's findings against what's already listed in that section:
@@ -97,10 +97,8 @@ server is all that's needed — there's no second service to bring up.
 
 ### 1. Test coverage — unit gaps and e2e
 
-- Run `yarn test` (Vitest, via `vitest.config.ts`'s `getViteConfig`). As of this writing there
-  are **no test files anywhere in `src/`** — re-verify, don't assume, but if that's still true,
-  treat "zero unit test coverage" itself as the headline finding rather than listing files
-  individually.
+- Run `yarn test` (Vitest). The tests live in `test/`, including a build smoke test and one for
+  the Cloudflare headers. Look for pages, components and data they don't cover.
 - **E2e coverage**: there is no e2e framework present (no Playwright/Cypress — re-verify, don't
   assume). Treat "no e2e tooling" itself as a finding, then assess actual coverage of key flows
   by walking them in the browser via `claude-in-chrome` as a manual substitute:
@@ -109,8 +107,7 @@ server is all that's needed — there's no second service to bring up.
   - Each internal attraction route (`/attractions/boxpark`, `/attractions/chicken-mile`,
     `/attractions/fairfield-halls`, `/attractions/the-mall`, `/attractions/tombstone`) resolves
     and renders without error
-  - The external attraction link (`https://croydon-chicken-mile.vercel.app`, marked
-    `external: true` in `index.astro`) actually opens and doesn't 404
+  - Outbound links on the attraction pages actually open and don't 404
   - Sitemap (`/sitemap-index.xml`, `/sitemap-0.xml`) generates and lists all live routes
   For each flow, report whether it currently has automated coverage, and recommend Playwright
   as the addition if e2e coverage is deemed worthwhile for a site this size (weigh this against
@@ -131,8 +128,8 @@ server is all that's needed — there's no second service to bring up.
 
 - Lighthouse performance score and Core Web Vitals (LCP, CLS, INP) per route
 - Astro build output (`yarn build` → `dist/`): bundle size, unused JS/CSS, render-blocking
-  resources — especially the Google Fonts `<link>` tags loaded in `Layout.astro` (check
-  `font-display`, whether self-hosting would help), image weight (check `public/` and any
+  resources — including the self-hosted fonts in `public/fonts/` (check `font-display` and
+  preloading), image weight (check `public/` and any
   images referenced per attraction page), whether `modulePreload: { polyfill: false }` in
   `astro.config.mjs` is actually appropriate for the target browser support
 - Since this is a static/SSG site with no backend, there's no server response-time check to do —
@@ -146,7 +143,7 @@ server is all that's needed — there's no second service to bring up.
 - Open Graph and Twitter card tags (already present in `Layout.astro` — verify they render
   correctly per page, not just on the home page)
 - `sitemap-index.xml` presence and correctness (via `@astrojs/sitemap`), `robots.txt` presence
-  in `public/` (currently only `favicon.svg` exists there — re-verify, don't assume)
+  and correctness in `public/`
 - Semantic heading structure per route, canonical URL correctness (`Astro.url.pathname` based —
   verify no duplicate-content routes)
 
@@ -155,18 +152,17 @@ server is all that's needed — there's no second service to bring up.
 - Screenshot each route (home + all 5 attraction pages) at ~375px and ~1280px via
   `claude-in-chrome` — look for layout breakage, especially around the attraction card grid and
   the display-font headings at small widths
-- Console errors on load/navigation (`read_console_messages`), broken links (internal routes and
-  the one external attraction link), dead-end states (e.g. a 404 page — check one exists and is
-  styled, not the default Astro/Vercel one)
+- Console errors on load/navigation (`read_console_messages`), broken links (internal and
+  outbound), dead-end states (e.g. that an unknown URL shows the custom `src/pages/404.astro`)
 
 ### 6. Security
 
 - Dependency vulnerabilities: `yarn audit` against `yarn.lock`
-- External links: any `target="_blank"` (e.g. the external chicken-mile link) should carry
+- External links: any `target="_blank"` should carry
   `rel="noopener noreferrer"` — check for reverse-tabnabbing exposure
-- Response headers set at the Vercel edge (CSP, HSTS, X-Content-Type-Options, Referrer-Policy) —
-  check for a `vercel.json` defining these; note if none exists and Vercel's defaults are being
-  relied on entirely
+- Response headers (CSP, HSTS, X-Content-Type-Options, Referrer-Policy) are set in
+  `public/_headers` — check the live site actually serves them (`curl -sI`) and that the CSP has
+  no origins the site no longer uses
 - No secrets should be needed for this static site (no `.env` committed — `.gitignore` already
   excludes `.env`/`.env.production`), but check for accidental inline API keys or analytics IDs
   that shouldn't be public in `astro.config.mjs` or page source
@@ -175,8 +171,8 @@ server is all that's needed — there's no second service to bring up.
 
 ### 7. Content & roadmap alignment
 
-There's no `ROADMAP.md` in this repo. Instead, treat the `README.md` and the site's own copy as
-the source of truth and check for drift:
+Check `ROADMAP.md`'s ticked items against what's actually live, then check the `README.md` and
+the site's own copy for drift:
 - Does every attraction described in `README.md` ("the world's largest tombstone, a decaying
   shopping mall, the Chicken Mile") actually have a live, working page or link?
 - Do any pages contain placeholder/lorem-ipsum text, TODO/FIXME comments, or obviously
@@ -200,7 +196,7 @@ typed, non-duplicated, or free of dead weight — that's what this category cove
   custom properties already defined in `Layout.astro`'s `:root` block instead of being re-typed
   as hex codes, values inlined 3+ times that should be a named constant.
 - **Bad patterns** — inline `<style>` blocks duplicated per page instead of shared/global styles,
-  magic strings for routes/URLs (e.g. the external chicken-mile URL hardcoded in `index.astro`),
+  magic strings for routes/URLs,
   hardcoded copy that should live in a shared data file if it's referenced in more than one
   place, non-semantic HTML where a semantic element exists.
 - **Dead code** — exported symbols/components not imported anywhere in the project, commented-
@@ -211,6 +207,17 @@ typed, non-duplicated, or free of dead weight — that's what this category cove
 - This is a personal/small project (a 6-page static content site) — keep findings proportionate.
   Don't recommend enterprise-scale tooling (e.g. a full CI a11y pipeline, a large e2e suite) as
   a "blocker"; note it as a "nice to have" instead unless it's actually broken for a real user.
+- **Start every new finding with a severity**, straight after the checkbox: `**[blocker]**`,
+  `**[high]**`, `**[medium]**` or `**[low]**`.
+  - `[blocker]`: exploitable now, loses or leaks data, or breaks a main user flow in production.
+  - `[high]`: a real security, accessibility or functional problem that real users will hit.
+  - `[medium]`: worth fixing, but limited in effect or easy to work around.
+  - `[low]`: tidy-ups, nice-to-haves and extra test coverage of low-risk code.
+  When unsure between two, pick the lower one and say why. Give the count per severity in the
+  run-log line. Don't add severities to lines from earlier audits.
+- When you finish, check for open "AUDIT.md complete – re-run" issues
+  (`gh issue list --state open --search "AUDIT.md complete in:title"`). This run makes them out of
+  date, so list them in your summary for the user to close. Don't close them yourself.
 - Cite every finding with a route, file:line, or screenshot — no vague "could be improved"
   entries.
 - **Every checklist item must be independently reviewable as one small PR**. If a finding is
