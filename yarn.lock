@@ -99,10 +99,10 @@
     "@astrojs/compiler-binding" "0.6.0"
     esrap "^2.4.2"
 
-"@astrojs/internal-helpers@^0.14.1":
-  version "0.14.1"
-  resolved "https://registry.yarnpkg.com/@astrojs/internal-helpers/-/internal-helpers-0.14.1.tgz#9b86c055e54fafc4e08f2cb03d8c91783dcc5fc8"
-  integrity sha512-Rwzc8NdRBQAaL+G2W9NyyT6BYrVuaBUPrjSF8hKCr3EG2W/74ALLy6hByL59t8XqJ4if9p1gYr8VITX6Cdtzxw==
+"@astrojs/internal-helpers@^0.14.1", "@astrojs/internal-helpers@^0.14.2":
+  version "0.14.2"
+  resolved "https://registry.yarnpkg.com/@astrojs/internal-helpers/-/internal-helpers-0.14.2.tgz#6f6620f3bfbc26061dfb2996d3d863bbecf9cc8f"
+  integrity sha512-d/qsqQs4sg4jgWD8sRhNOYm/tLt6UNFPHR/+AL2gsZnYibPwYHeyWroPNAI+Qar5FSlsBRTFlWDQbPwZmlnpfA==
   dependencies:
     "@types/hast" "^3.0.5"
     "@types/mdast" "^4.0.4"
@@ -153,10 +153,10 @@
   dependencies:
     prismjs "^1.30.0"
 
-"@astrojs/runtime@^0.1.6", "@astrojs/runtime@^0.1.7":
-  version "0.1.7"
-  resolved "https://registry.yarnpkg.com/@astrojs/runtime/-/runtime-0.1.7.tgz#e7f6219c8f09ea297013f5ab51e0e0d55fd18294"
-  integrity sha512-soDcf4W4YUNhbH1v5KnDvIacVBVWOI1hfnsKxUhdVlD6Nq+JepvVJg4AYp4Yfj9Re49UtWQcIl3lTEPzWfJa2Q==
+"@astrojs/runtime@^0.1.8", "@astrojs/runtime@^0.1.9":
+  version "0.1.9"
+  resolved "https://registry.yarnpkg.com/@astrojs/runtime/-/runtime-0.1.9.tgz#8bf39a9037ce0565d507933824d0785e3448b427"
+  integrity sha512-c6L5YPb0fY4REeRy221KCm+YSsa+FCeEjOxOVu0yOWyiylMTLelVIzYKlFLKrXDHAR1JIO4ro6LMLCuClhQzpg==
   dependencies:
     "@oslojs/encoding" "^1.1.0"
     clsx "^2.1.1"
@@ -179,14 +179,14 @@
     is-docker "^4.0.0"
     package-manager-detector "^1.9.0"
 
-"@astrojs/vite-plugin-astro@^0.1.9":
-  version "0.1.9"
-  resolved "https://registry.yarnpkg.com/@astrojs/vite-plugin-astro/-/vite-plugin-astro-0.1.9.tgz#feb8118319df26707db51c20573ede2386f1843a"
-  integrity sha512-X3OPR5eJ4wrJYO7DmCMGBBd8BwpDJdgle25q+meh0dRl7R+UDvmasF3AWLNDZVHggFYfscOTyEm14nSF+cGzgg==
+"@astrojs/vite-plugin-astro@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@astrojs/vite-plugin-astro/-/vite-plugin-astro-0.1.10.tgz#6c860718ab716df4f7c5e3a802f91f52aad0e52c"
+  integrity sha512-lgKNjQsvbKpO1kfAY99/AkqsJlBD80nE9mcDtSq61Q286kZJhd6FOCmZrN3xrpuDdc+n4F6TADMTeq+R0Okq0g==
   dependencies:
     "@astrojs/compiler-rs" "^0.6.0"
-    "@astrojs/internal-helpers" "^0.14.1"
-    "@astrojs/runtime" "^0.1.6"
+    "@astrojs/internal-helpers" "^0.14.2"
+    "@astrojs/runtime" "^0.1.8"
     common-ancestor-path "^2.0.0"
     devalue "^6.0.4"
     magic-string "^1.4.5"
@@ -1574,16 +1574,16 @@ assertion-error@^2.0.1:
   integrity sha512-Izi8RQcffqCeNVgFigKli1ssklIbpHnCYc6AknXGYoB6grJqyeby7jv12JUQgmTAnIDnbck1uxksT4dzN3PWBA==
 
 astro@^7.4.7:
-  version "7.5.5"
-  resolved "https://registry.yarnpkg.com/astro/-/astro-7.5.5.tgz#c2d99cedb872939fc937fa681159e90b58856926"
-  integrity sha512-vPxGQhnruSR17WgLkh49xVuyiJsj6FIhF/QYocqws2H4yK1I5td9LVAUOeVPORxXkw7s4qtsnzr9n7IXk6vgsw==
+  version "7.5.8"
+  resolved "https://registry.yarnpkg.com/astro/-/astro-7.5.8.tgz#7c33b5eb52b0b6fc75b75ca69852e88112fdcb21"
+  integrity sha512-JwkDjqJoAkypbviN1ogw2eeuAjn2fIQ0bfpOw213wp/gGaxnwOh7UBsgs0qSDlFaU6oymkOi1+vMy/k5zDPKyA==
   dependencies:
     "@astrojs/compiler-rs" "^0.6.0"
-    "@astrojs/internal-helpers" "^0.14.1"
+    "@astrojs/internal-helpers" "^0.14.2"
     "@astrojs/markdown-satteri" "^0.5.1"
-    "@astrojs/runtime" "^0.1.7"
+    "@astrojs/runtime" "^0.1.9"
     "@astrojs/telemetry" "^3.4.2"
-    "@astrojs/vite-plugin-astro" "^0.1.9"
+    "@astrojs/vite-plugin-astro" "^0.1.10"
     "@capsizecss/unpack" "^4.0.1"
     "@clack/prompts" "^1.9.0"
     "@oslojs/encoding" "^1.1.0"
@@ -1849,9 +1849,9 @@ domhandler@^5.0.3:
     domelementtype "^2.3.0"
 
 domhandler@^6.0.0:
-  version "6.0.1"
-  resolved "https://registry.yarnpkg.com/domhandler/-/domhandler-6.0.1.tgz#75f351a03a6e10c35e08418f9cf0d287e00797cf"
-  integrity sha512-gYzvtM72ZtxQO0T048kd6HWSbbGCNOUwcnfQ01cqIJ4X2IYKFFHZ5mKvrQETcFXxsRObZulDaKmy//R7TPtsBg==
+  version "6.0.2"
+  resolved "https://registry.yarnpkg.com/domhandler/-/domhandler-6.0.2.tgz#be160045c64b527ec02f423c2b66eaf83516102d"
+  integrity sha512-eLQaAZDHls4c867VNc6AVLVJA7gHrfPZ3luDgMcAMTcvIMKgurOc3C9RXK9iSIbpx++4S935zfbKklHRxu2YFQ==
   dependencies:
     domelementtype "^3.0.0"
 
@@ -1888,9 +1888,9 @@ emoji-regex@^10.3.0:
   integrity sha512-toUI84YS5YmxW219erniWD0CIVOo46xGKColeNQRgOzDorgBi1v4D71/OFzgD9GO2UGKIv1C3Sp8DAn0+j5w7A==
 
 entities@^9.0.0:
-  version "9.0.0"
-  resolved "https://registry.yarnpkg.com/entities/-/entities-9.0.0.tgz#c45df3cdbc5ce805474759f4ec4ea7907d9d5477"
-  integrity sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg==
+  version "9.0.1"
+  resolved "https://registry.yarnpkg.com/entities/-/entities-9.0.1.tgz#a66171ece3fc4b53a86fdaa8f4e693cc19658c0b"
+  integrity sha512-YJs5PJ5WPR5MgMFhLzlhcNsLsL/x9jb3XX57cT6K8CrqsONOJO5kRF54EFpTf8lyPu4xco6xXstrxJscfMa+Ew==
 
 error-stack-parser-es@^1.0.5:
   version "1.0.5"
@@ -1903,9 +1903,9 @@ es-module-lexer@^2.3.2:
   integrity sha512-poHGpORABojJJucnV9KbOavETW8lBVnphkW77ER5/BQ5Fz7oXSoCNek7IH3vR5nRjdsEz926ibFYX8KtLQmdyw==
 
 es-module-lexer@^3.0.5:
-  version "3.0.6"
-  resolved "https://registry.yarnpkg.com/es-module-lexer/-/es-module-lexer-3.0.6.tgz#588c80eefe80a20c3279fe70f8ca8e957289155c"
-  integrity sha512-dxejjGGOnn4W1HOwgTTXHJS6aFcjtxe78wgC5RqzukY/OtlU7xkXmWN0EwNfYvMO1obVaWVrghLsyqm8ego/qw==
+  version "3.0.7"
+  resolved "https://registry.yarnpkg.com/es-module-lexer/-/es-module-lexer-3.0.7.tgz#2e8082e2f83dff2c481e5e4ff19560f0c1489334"
+  integrity sha512-Kuqmt53ASbEqxgVwuD4KIXA45mXzUFVl4s1/f1B9ppVFaiM/BFmURiIoKi17E08NzRf6voUcRZQyYJ/faJcnBw==
 
 esbuild@0.28.2:
   version "0.28.2"
@@ -2227,9 +2227,9 @@ lightningcss@^1.33.0:
     lightningcss-win32-x64-msvc "1.33.0"
 
 lru-cache@^11.5.3:
-  version "11.6.8"
-  resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-11.6.8.tgz#5f6330a8b417537b1a00a002371a5b179ff2e11c"
-  integrity sha512-i5hM0ZXY5JtjWdztpdosleuUR+K6aeGoSVFH/Z7lDjIqUnnBtE/2HtDUvlunLvWM1o/iGRUmjzV6mN1iDgtCyA==
+  version "11.6.9"
+  resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-11.6.9.tgz#c5a477eeccd3a5da398fbe39354b00300f2c0e14"
+  integrity sha512-S9Si6keZAP3+JCmr+SK2GnQlSatozVlPCuiZfo5/afBiDKVBfn1f7m5W2VcAk5IgeztzvsfM7Qe8ndF4f5F+jQ==
 
 magic-string@^1.4.5:
   version "1.5.4"
@@ -2483,9 +2483,9 @@ process-ancestry@^0.1.0:
   integrity sha512-tGqJW/UnclpYASFcM6Xh8D8l/BMtaQ9+CSG0vlJSJTcdMM4lDRv4c6H0Pdcsfted+bVczdYSfk2fdukg2gQkZg==
 
 property-information@^7.0.0:
-  version "7.2.0"
-  resolved "https://registry.yarnpkg.com/property-information/-/property-information-7.2.0.tgz#0809b34264e995c0bfcd3227028a1e35210af80a"
-  integrity sha512-IAtzIB6sUiWaJYrX9smp3V46pBGbBeLFRGdh25kg1334VcBlD8HzhPeNIWQH9zhGmo2itIe25EHt9dQP7G5hmg==
+  version "7.3.0"
+  resolved "https://registry.yarnpkg.com/property-information/-/property-information-7.3.0.tgz#97218d570ef19fb29c8e97a5d2786ccb1993460a"
+  integrity sha512-FgqdWU/LaAnECmjJoPmT9wlQ1llKqFQzVFMh76GguyZogky9bVX3U0Fj3V3YKR7REr06MxAgtKBl9WMVLPu6rQ==
 
 radix3@^1.1.2:
   version "1.1.2"
