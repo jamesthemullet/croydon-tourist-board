@@ -114,25 +114,25 @@
     yaml "^2.9.1"
 
 "@astrojs/language-server@^2.17.3":
-  version "2.17.4"
-  resolved "https://registry.yarnpkg.com/@astrojs/language-server/-/language-server-2.17.4.tgz#6b5d73a9ed788b75905687a4c8c43a4596d8ffda"
-  integrity sha512-l85VkU3PDG15Q4RsnKfnnicOPAOyVoNEeXCtezWkME4yU/DEbqZgUuAc5UENRa5FuAxRJOIcBcWJSwTwODXn1A==
+  version "2.17.5"
+  resolved "https://registry.yarnpkg.com/@astrojs/language-server/-/language-server-2.17.5.tgz#40ee796d5200247170b8323375ba1b1d8c641487"
+  integrity sha512-6AECEfQr5XuOz/Kv2SCO3bRUDijlUK0qrv9Ti//+st76Z7Qqx1zvM8jpz2zi+pQPZhE9MIwkuXIUp2LCsnzDjA==
   dependencies:
     "@astrojs/astro2tsx" "^0.1.6"
     "@astrojs/yaml2ts" "^0.2.4"
-    "@volar/kit" "~2.4.31"
-    "@volar/language-core" "~2.4.31"
-    "@volar/language-server" "~2.4.31"
-    "@volar/language-service" "~2.4.31"
+    "@volar/kit" "~2.4.33"
+    "@volar/language-core" "~2.4.33"
+    "@volar/language-server" "~2.4.33"
+    "@volar/language-service" "~2.4.33"
     muggle-string "^1.0.6"
     tinyglobby "^0.2.17"
-    volar-service-css "0.0.71"
-    volar-service-emmet "0.0.71"
-    volar-service-html "0.0.71"
-    volar-service-prettier "0.0.71"
-    volar-service-typescript "0.0.71"
-    volar-service-typescript-twoslash-queries "0.0.71"
-    volar-service-yaml "0.0.71"
+    volar-service-css "0.0.72"
+    volar-service-emmet "0.0.72"
+    volar-service-html "0.0.72"
+    volar-service-prettier "0.0.72"
+    volar-service-typescript "0.0.72"
+    volar-service-typescript-twoslash-queries "0.0.72"
+    volar-service-yaml "0.0.72"
     vscode-html-languageservice "^5.6.2"
     vscode-uri "^3.2.0"
 
@@ -1444,32 +1444,32 @@
     convert-source-map "^2.0.0"
     tinyrainbow "^3.2.0"
 
-"@volar/kit@~2.4.31":
-  version "2.4.33"
-  resolved "https://registry.yarnpkg.com/@volar/kit/-/kit-2.4.33.tgz#ccb5fc9f890773260ca81bd51145a94c208d11b8"
-  integrity sha512-EN05iepWNNjOiLNh5S0qLowYFKLlKGcWaV3VgVW0+IcpvOcXWtwU23WHVckO2gsjAkDOF04Ld/hSuCiQ5knd1Q==
+"@volar/kit@~2.4.33":
+  version "2.4.36"
+  resolved "https://registry.yarnpkg.com/@volar/kit/-/kit-2.4.36.tgz#a61eda54d2baf3470f9fec55d76771e8053b7503"
+  integrity sha512-/P+q2JuI+K5LLRnbgSF6twYqoS0giGD7hMVIVwlz5/vCRWFsyfTgJIWt0dbTe4mv0gmYUJcdxesrBzStB7r+lw==
   dependencies:
-    "@volar/language-service" "2.4.33"
-    "@volar/typescript" "2.4.33"
+    "@volar/language-service" "2.4.36"
+    "@volar/typescript" "2.4.36"
     typesafe-path "^0.2.2"
     vscode-languageserver-textdocument "^1.0.11"
     vscode-uri "^3.0.8"
 
-"@volar/language-core@2.4.33", "@volar/language-core@~2.4.31":
-  version "2.4.33"
-  resolved "https://registry.yarnpkg.com/@volar/language-core/-/language-core-2.4.33.tgz#cea7e35d5892afe6da34711d31102e1bc1099115"
-  integrity sha512-L9ca3VBXO/2kmch+W9DZScEPbtRgHMG1bI+ok9an6bRrV3faaLZMO6pv+H65VHkO2DGWXeRMu+06kl6TYrm7DA==
+"@volar/language-core@2.4.36", "@volar/language-core@~2.4.33":
+  version "2.4.36"
+  resolved "https://registry.yarnpkg.com/@volar/language-core/-/language-core-2.4.36.tgz#5e7d5688ada1607df6c7a28dab47ad258585dd92"
+  integrity sha512-px5Bgk9lEeYJpnEsn86A1Rtz/KWzA0j+J/BbHOOdHlEH6N6nIxE9qvCO21STTjJ5neL9GmKYthAMjfeboil1Sw==
   dependencies:
-    "@volar/source-map" "2.4.33"
+    "@volar/source-map" "2.4.36"
 
-"@volar/language-server@~2.4.31":
-  version "2.4.33"
-  resolved "https://registry.yarnpkg.com/@volar/language-server/-/language-server-2.4.33.tgz#4e0814c9e5cfa51790a711e270dc4f83bc94c7a9"
-  integrity sha512-36E1T3mi8BfTnUu/tZqz+cPzaqWKaeZ9miMJwgf3i8aBNGB+iY70AFrMLgJx0mddDHx1uW0429TYkeB/04Mw0w==
+"@volar/language-server@~2.4.33":
+  version "2.4.36"
+  resolved "https://registry.yarnpkg.com/@volar/language-server/-/language-server-2.4.36.tgz#c9bc778ebc927f85d4fa043babef86eef9243a8e"
+  integrity sha512-ZCrsmPWLoIYJUzs8it/VnZR0FVMHBD69Ur5x/fu/DPirfoF798PGWNs892kgpoPSol+q3S8k5VKOMHQsz11MzA==
   dependencies:
-    "@volar/language-core" "2.4.33"
-    "@volar/language-service" "2.4.33"
-    "@volar/typescript" "2.4.33"
+    "@volar/language-core" "2.4.36"
+    "@volar/language-service" "2.4.36"
+    "@volar/typescript" "2.4.36"
     path-browserify "^1.0.1"
     request-light "^0.7.0"
     vscode-languageserver "^9.0.1"
@@ -1477,28 +1477,28 @@
     vscode-languageserver-textdocument "^1.0.11"
     vscode-uri "^3.0.8"
 
-"@volar/language-service@2.4.33", "@volar/language-service@~2.4.31":
-  version "2.4.33"
-  resolved "https://registry.yarnpkg.com/@volar/language-service/-/language-service-2.4.33.tgz#7a00c0f365c81834559ebb8a3c2728c96d99babc"
-  integrity sha512-efPlcF4VtcrPtj7XhhnNSF0eXfdowo2Kw/vLMD9Hn71dQzaWi/hNsLQ9vChZyMV7dK74jnL2jU9vtD/vkDslBw==
+"@volar/language-service@2.4.36", "@volar/language-service@~2.4.33":
+  version "2.4.36"
+  resolved "https://registry.yarnpkg.com/@volar/language-service/-/language-service-2.4.36.tgz#c41b61f6776302c4fc80cc723e3a9e0eade9db46"
+  integrity sha512-h8+7/BzMww3CDcG+fZPTAtQmnzPElYFpjRu0GlAB+Y2ASe7+8VVZ6vvCjQsuwio6KpeD1h4LgZZxUJoVlPf3Yw==
   dependencies:
-    "@volar/language-core" "2.4.33"
+    "@volar/language-core" "2.4.36"
     vscode-languageserver-protocol "^3.17.5"
     vscode-languageserver-textdocument "^1.0.11"
     vscode-uri "^3.0.8"
 
-"@volar/source-map@2.4.33":
-  version "2.4.33"
-  resolved "https://registry.yarnpkg.com/@volar/source-map/-/source-map-2.4.33.tgz#0931197a1ee7db7d7966a92f83d6add326a4bbdf"
-  integrity sha512-wyixlrG2LrwZ3SdQSMn5MZV4++j5BjD7Q0gxaHW1I3XBjXfMN5Dvs7vQvaJJu5n6+xFi0ruGyZK5sprlcYzCsw==
+"@volar/source-map@2.4.36":
+  version "2.4.36"
+  resolved "https://registry.yarnpkg.com/@volar/source-map/-/source-map-2.4.36.tgz#bc0e122cdd412acbaeced5d26e1a7e7966ff4430"
+  integrity sha512-Guja5M9n2UXgzLOpWHKAW9e7396Sl9HEcl8a0YzCA+uLuugTb1eR4MRDMkKxOF87eocotWxk/luxkbeJ6eguZQ==
 
-"@volar/typescript@2.4.33":
-  version "2.4.33"
-  resolved "https://registry.yarnpkg.com/@volar/typescript/-/typescript-2.4.33.tgz#65955c8957d2e88d9cf3a5e0c8243859cc447d14"
-  integrity sha512-SIcmP2yg3JHT5E+D1CfXVbC1yZM0l+Hg+KJKPg11Otlh8rjVwZbB3jqCY38l9hA/HacFkdt/6txLGfnewC+dNw==
+"@volar/typescript@2.4.36":
+  version "2.4.36"
+  resolved "https://registry.yarnpkg.com/@volar/typescript/-/typescript-2.4.36.tgz#91ef89facc6bf9f67a4773554c1c332ef812fc54"
+  integrity sha512-MZWPEOwz8KUWr3aNZmTtnQ5GFtyiDLi09I9nbCRC4hH2RnNhskI07iTjSTOxTGdNXE95wKrxLyqijb98EVrfOw==
   dependencies:
-    "@volar/language-core" "2.4.33"
-    "@volar/language-service" "2.4.33"
+    "@volar/language-core" "2.4.36"
+    "@volar/language-service" "2.4.36"
     path-browserify "^1.0.1"
     vscode-uri "^3.0.8"
 
@@ -1529,11 +1529,11 @@ ajv-i18n@^4.2.0:
   integrity sha512-v/ei2UkCEeuKNXh8RToiFsUclmU+G57LO1Oo22OagNMENIw+Yb8eMwvHu7Vn9fmkjJyv6XclhJ8TbuigSglPkg==
 
 ajv@^8.17.1:
-  version "8.20.0"
-  resolved "https://registry.yarnpkg.com/ajv/-/ajv-8.20.0.tgz#304b3636add88ba7d936760dd50ece006dea95f9"
-  integrity sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA==
+  version "8.21.0"
+  resolved "https://registry.yarnpkg.com/ajv/-/ajv-8.21.0.tgz#05db1e02490dee4a3c456ae5da516268010e5e85"
+  integrity sha512-Eyl0v5TPG03C86vR1zCZ0FWzVkgnLBKhjRcw9UgatB4nKgQtjdyJkfz2ZZtELcr8Mi/8hYgaHs8dDN5vRkwgTA==
   dependencies:
-    fast-deep-equal "^3.1.3"
+    fast-deep-equal "^3.1.5"
     fast-uri "^3.0.1"
     json-schema-traverse "^1.0.0"
     require-from-string "^2.0.2"
@@ -1681,9 +1681,9 @@ chokidar@^5.0.0:
     readdirp "^5.0.0"
 
 ci-info@^4.4.0, ci-info@^4.5.0:
-  version "4.5.0"
-  resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-4.5.0.tgz#1137cc57dff66ddebae6e697f96938182f19247f"
-  integrity sha512-d1uM8k5UZEyPza1n/MG3ko8nKupKN0KJpFsipgPcgaCCvV+IqIfJ+NzTjetlLM+UcXZx3+cLrNr76+eAO7G1Mw==
+  version "4.6.0"
+  resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-4.6.0.tgz#cfc6050c41bd4bfb0cb9348edaaa326f1015bc3d"
+  integrity sha512-cT43wWlggUbkNe0aQQo9qvHOnvrFdIQ8M2wJTz8Ezn3jHLpXpN+DQaOVLC/F7+51mk3WFmqiX3Jf5G5orCxffg==
 
 cliui@^9.0.1:
   version "9.0.1"
@@ -1856,9 +1856,9 @@ domhandler@^6.0.0:
     domelementtype "^3.0.0"
 
 domutils@^3.2.2, domutils@^4.1.0:
-  version "4.1.2"
-  resolved "https://registry.yarnpkg.com/domutils/-/domutils-4.1.2.tgz#c94960cf772574b1013b6f73054be59046722fe2"
-  integrity sha512-oSgrKh9KaGyxAsJSThQksmgAExC1H+pns6jiR63KYshmOIO96L5mt77RwcjsVT9SyRH/AyjLOVqORK49HQ+XAg==
+  version "4.2.0"
+  resolved "https://registry.yarnpkg.com/domutils/-/domutils-4.2.0.tgz#7be7bf220a4f40f373590433f5236fd85ea9440c"
+  integrity sha512-Qn7nF7AvLmxdpows1a5QaFqXUxmOBalMx6zi/ieaDaef+ogJ/TCFxudPAdZSZEOVtGB19uDzwGqjNXfL9QObWg==
   dependencies:
     dom-serializer "^3.2.0"
     domelementtype "^3.0.0"
@@ -1968,10 +1968,10 @@ extend@^3.0.0:
   resolved "https://registry.yarnpkg.com/extend/-/extend-3.0.2.tgz#f8b1136b4071fbd8eb140aff858b1019ec2915fa"
   integrity sha512-fjquC59cD7CyW6urNXK0FBufkZcoiGG80wTuPujX590cB5Ttln20E2UB4S/WARVqhXffZl2LNgS+gQdPIIim/g==
 
-fast-deep-equal@^3.1.3:
-  version "3.1.3"
-  resolved "https://registry.yarnpkg.com/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz#3a7d56b559d6cbc3eb512325244e619a65c6c525"
-  integrity sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==
+fast-deep-equal@^3.1.5:
+  version "3.1.5"
+  resolved "https://registry.yarnpkg.com/fast-deep-equal/-/fast-deep-equal-3.1.5.tgz#f6c0eacb056bf6389a851a1a5cb8ea7a2e82f763"
+  integrity sha512-FtbypQDYF6ec2oKHa0VSv9i/6OLyorn5YhL0q72e4VVu8Inec6UaCbRBhvEVluXXr6JO3Y/612ajh9VnS1N2wQ==
 
 fast-string-truncated-width@^3.0.2:
   version "3.0.3"
@@ -2079,9 +2079,9 @@ h3@^1.15.11:
     uncrypto "^0.1.3"
 
 hast-util-to-html@^9.0.7:
-  version "9.0.7"
-  resolved "https://registry.yarnpkg.com/hast-util-to-html/-/hast-util-to-html-9.0.7.tgz#c57ebbf2ccd2cf8f441f59fc4f0c9ec7376d4f03"
-  integrity sha512-HYNDA3qdnzUPitY/LcQm1nWs8z0cWFNH1Nz09jdI/tXifAqF7h3+jrLl4S/b9Mi4VSjn0Dsn54ctuTV6zhBthA==
+  version "9.1.0"
+  resolved "https://registry.yarnpkg.com/hast-util-to-html/-/hast-util-to-html-9.1.0.tgz#bee4cc0574ad3fa23e05068cc71719045f4d92bf"
+  integrity sha512-o8ER79mNvGm8s/SClgdDEz/73bavXd6pdjf+x5JdH8rEAOBG0d5aJQRRpQ13rQSr5DJ5a3bYpNYVwh1CJQi3tw==
   dependencies:
     "@types/hast" "^3.0.0"
     "@types/unist" "^3.0.0"
@@ -2090,7 +2090,7 @@ hast-util-to-html@^9.0.7:
     hast-util-whitespace "^3.0.0"
     html-void-elements "^3.0.0"
     mdast-util-to-hast "^13.0.0"
-    property-information "^7.0.0"
+    property-information "^7.3.0"
     space-separated-tokens "^2.0.0"
     stringify-entities "^4.0.0"
     zwitch "^2.0.4"
@@ -2133,16 +2133,16 @@ is-plain-obj@^4.0.0:
   integrity sha512-+Pgi+vMuUNkJyExiMBt5IlFoMyKnr5zhJ4Uspz58WOhBF5QoIZkFyNHIbBAtHwzVAgk5RtndVNsDRN61/mmDqg==
 
 json-schema-traverse@^1.0.0:
-  version "1.0.0"
-  resolved "https://registry.yarnpkg.com/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz#ae7bcb3656ab77a73ba5c49bf654f38e6b6860e2"
-  integrity sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug==
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/json-schema-traverse/-/json-schema-traverse-1.1.0.tgz#4d3bc117e252219f077621ac5964f496ccc3ab3e"
+  integrity sha512-//F+WGC8uFp9ueYWUKQhHohF6O7Gud7No1BI/o8OsZ/i/m3AshiQbfgyz3tsTrdpATdM9o8/ngzoK2OmGRGeWw==
 
 jsonc-parser@^2.3.0:
   version "2.3.1"
   resolved "https://registry.yarnpkg.com/jsonc-parser/-/jsonc-parser-2.3.1.tgz#59549150b133f2efacca48fe9ce1ec0659af2342"
   integrity sha512-H8jvkz1O50L3dMZCsLqiuB2tA7muqbSg1AtGEkN0leAqGjsUzDJir3Zwr02BhqdcITPg3ei3mZ+HjMocAknhhg==
 
-jsonc-parser@^3.0.0, jsonc-parser@^3.3.1:
+jsonc-parser@^3.3.1:
   version "3.3.1"
   resolved "https://registry.yarnpkg.com/jsonc-parser/-/jsonc-parser-3.3.1.tgz#f2a524b4f7fd11e3d791e559977ad60b98b798b4"
   integrity sha512-HUgH65KyejrUFPvHFPbqOY0rsFip3Bo5wb4ngvdi1EpCYWUQDC5V+Y7mZws+DLkr4M//zQJoanu1SP+87Dv1oQ==
@@ -2468,9 +2468,9 @@ postcss@^8.5.35:
     source-map-js "^1.3.0"
 
 prettier@^3.8.1:
-  version "3.10.2"
-  resolved "https://registry.yarnpkg.com/prettier/-/prettier-3.10.2.tgz#b5cecbafb490b54f749723ca735ee3407a5834c9"
-  integrity sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==
+  version "3.10.3"
+  resolved "https://registry.yarnpkg.com/prettier/-/prettier-3.10.3.tgz#8f1122175905f7538bb46dd98520d4c256a97431"
+  integrity sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==
 
 prismjs@^1.30.0:
   version "1.30.0"
@@ -2482,10 +2482,10 @@ process-ancestry@^0.1.0:
   resolved "https://registry.yarnpkg.com/process-ancestry/-/process-ancestry-0.1.0.tgz#06a18bb06c413d827502190458fc7604ee6b3ded"
   integrity sha512-tGqJW/UnclpYASFcM6Xh8D8l/BMtaQ9+CSG0vlJSJTcdMM4lDRv4c6H0Pdcsfted+bVczdYSfk2fdukg2gQkZg==
 
-property-information@^7.0.0:
-  version "7.3.0"
-  resolved "https://registry.yarnpkg.com/property-information/-/property-information-7.3.0.tgz#97218d570ef19fb29c8e97a5d2786ccb1993460a"
-  integrity sha512-FgqdWU/LaAnECmjJoPmT9wlQ1llKqFQzVFMh76GguyZogky9bVX3U0Fj3V3YKR7REr06MxAgtKBl9WMVLPu6rQ==
+property-information@^7.3.0:
+  version "7.3.1"
+  resolved "https://registry.yarnpkg.com/property-information/-/property-information-7.3.1.tgz#4bcc47c06cb5b613ff495d437fec99f6f3143770"
+  integrity sha512-6tr6T0RYsuvXzYJevaDr8TOAjZfE+WjbwU1V1H3u680jsNvMS4qWwwzC5cXt6TCGaSgv3iycTD4/KQwvCpZ4bw==
 
 radix3@^1.1.2:
   version "1.1.2"
@@ -2617,10 +2617,15 @@ satteri@^0.11.7:
     "@bruits/satteri-win32-arm64-msvc" "0.11.7"
     "@bruits/satteri-win32-x64-msvc" "0.11.7"
 
-sax@1.6.1, sax@^1.4.1:
+sax@1.6.1:
   version "1.6.1"
   resolved "https://registry.yarnpkg.com/sax/-/sax-1.6.1.tgz#4c23cf608c0b693ab54b4b5888e92cfe977b9843"
   integrity sha512-42tBVwLWnaQvW5zc4HbZrTuWccECCZfBi92FDuwtqxasH+JbPB3/FOKb1m222K42R4WxuxzzMsTswfzgtSu64Q==
+
+sax@^1.4.1:
+  version "1.8.1"
+  resolved "https://registry.yarnpkg.com/sax/-/sax-1.8.1.tgz#15ead9f64ca92bd97beae32dca8ed8010a93f9ca"
+  integrity sha512-eeTfYeNqx5qwVmnVcjreqzKR0tI7o/eTIKSEUjD3Wwje1jnjM0tJSvt4uCgn3HuXbBe7gC58sGhMklF6uCSOpQ==
 
 semver@^7.3.8, semver@^7.6.2, semver@^7.8.5, semver@^7.8.6:
   version "7.8.6"
@@ -2810,21 +2815,16 @@ tiny-inflate@^1.0.3:
   integrity sha512-pkY1fj1cKHb2seWDy0B16HeWyczlJA9/WW3u3c4z/NiWDsO3DOU5D7nhTLE9CF0yXv/QZFY7sEJmj24dK+Rrqw==
 
 tinybench@^6.2.3:
-  version "6.2.5"
-  resolved "https://registry.yarnpkg.com/tinybench/-/tinybench-6.2.5.tgz#b7be4ab85a6a2d82f32ecaeea5e76a3a7cfb1b9c"
-  integrity sha512-b/8GRMdnY4cqkfCLyaFpTGIv1qwfi3oT0mWaepwT++6Z/ZrYehNfZZ2JDKVLKGhNoEkS3IIB1ELtCT0XS5DtOA==
+  version "6.2.7"
+  resolved "https://registry.yarnpkg.com/tinybench/-/tinybench-6.2.7.tgz#89cedefa2b7e73b973e09c218b97295ece3058e3"
+  integrity sha512-CO9+BMBghgpeuvBvpfD6JBr8BTYriqINlXMgiBuAOfRVeId67nXQVgpIbBq/nuT43hxQjq7F92rxWNo3bsZhJw==
 
 tinyclip@^1.0.3:
   version "1.0.4"
   resolved "https://registry.yarnpkg.com/tinyclip/-/tinyclip-1.0.4.tgz#02188830b28a3bd6d4232102e48c6918e1fc0721"
   integrity sha512-0ZOndeM1XbPFlRTxgJUImbmtGXBvd6sUjre1BjKQwHMBFh2RRNakMprCG11wS087vPmJAyDX62e23jJ1N3a7QQ==
 
-tinyexec@^1.3.1:
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/tinyexec/-/tinyexec-1.5.1.tgz#e82b1a23469fd53ea259c55b0c3fca77c539f234"
-  integrity sha512-ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw==
-
-tinyexec@^1.5.1:
+tinyexec@^1.3.1, tinyexec@^1.5.1:
   version "1.6.0"
   resolved "https://registry.yarnpkg.com/tinyexec/-/tinyexec-1.6.0.tgz#aad3cc5d35fd1e02730d4d4f85452122dba22984"
   integrity sha512-0NVlXz0MHQ2c6UkCEgasj3w0M8hMj3KBF1Gy35yH0yJtOowfcoRj3pei9jZYJz5a4Z4MMLL/S7/5d2Tg0fX4Cw==
@@ -3054,52 +3054,52 @@ vitest@^5.0.0:
     tinyglobby "^0.2.17"
     why-is-node-running "3.2.1"
 
-volar-service-css@0.0.71:
-  version "0.0.71"
-  resolved "https://registry.yarnpkg.com/volar-service-css/-/volar-service-css-0.0.71.tgz#3f9b7b44c9bbb7e395fb9f2790ee5440f82b2c79"
-  integrity sha512-wRRFt9BpjMKCazcgOh67MSjUjiWUCAh99DyYSDIOTuxaRjEtDC7PpB0k1Y1wbJIW/pVtMUSVbpPo3UGSm0Byxw==
+volar-service-css@0.0.72:
+  version "0.0.72"
+  resolved "https://registry.yarnpkg.com/volar-service-css/-/volar-service-css-0.0.72.tgz#e748df347af54e3bb52b66643a6758f649502d3f"
+  integrity sha512-PaI2aJA6U5OcsTnnpsDYN/jFssNvD9OXvkWvjQOJOzbDlvK7jyWKLP+uKJ/6bMfiGaWP75TGM+6s7ayg9dS4fQ==
   dependencies:
     vscode-css-languageservice "^6.3.0"
     vscode-languageserver-textdocument "^1.0.11"
     vscode-uri "^3.0.8"
 
-volar-service-emmet@0.0.71:
-  version "0.0.71"
-  resolved "https://registry.yarnpkg.com/volar-service-emmet/-/volar-service-emmet-0.0.71.tgz#211911e824fa01319a8a55b14cd55fe790f2bed7"
-  integrity sha512-zqjzt6bN95e3CUstBm0PBFAJnrfz0ZAARka87fart46/gNCLLuP3Vujy8V/J8HEziTFLnfkgIASLFYPUhonJcA==
+volar-service-emmet@0.0.72:
+  version "0.0.72"
+  resolved "https://registry.yarnpkg.com/volar-service-emmet/-/volar-service-emmet-0.0.72.tgz#5e71738f554021b983be82c0869eb5ec6a379e6f"
+  integrity sha512-Dl4eOe5SAxpPVUbZnHY8oY9hnxLS2Fa1PFsxLyyggtJDuu1pSbVrKTm5PqiusQgmrO/K3BMwNj8lgH5WT+q0jg==
   dependencies:
     "@emmetio/css-parser" "^0.4.1"
     "@emmetio/html-matcher" "^1.3.0"
     "@vscode/emmet-helper" "^2.9.3"
     vscode-uri "^3.0.8"
 
-volar-service-html@0.0.71:
-  version "0.0.71"
-  resolved "https://registry.yarnpkg.com/volar-service-html/-/volar-service-html-0.0.71.tgz#c76725f04c853245a7a66814f04354a705230297"
-  integrity sha512-e8tHPhgQ7ooLfudAEIku+kgd9pWkq3SSz8RbnQDI1+Eb8wbenkLGHqoirLqz5ORLV6wIMr2Iv08RWBG5eOcgpw==
+volar-service-html@0.0.72:
+  version "0.0.72"
+  resolved "https://registry.yarnpkg.com/volar-service-html/-/volar-service-html-0.0.72.tgz#5c889ed6890b6e591d8d147150ee56f49cd0cce1"
+  integrity sha512-dqPBbxbKDjJ7kvKDr4kb+icOGtrb3SDgGtzvYUt3953FYmXSur9mXBvl/9zsr4UgKARHrptTu1nO70RR31lfVw==
   dependencies:
     vscode-html-languageservice "^5.3.0"
     vscode-languageserver-textdocument "^1.0.11"
     vscode-uri "^3.0.8"
 
-volar-service-prettier@0.0.71:
-  version "0.0.71"
-  resolved "https://registry.yarnpkg.com/volar-service-prettier/-/volar-service-prettier-0.0.71.tgz#988c39cc937f6c74c5f0df40ae91abcbe5399938"
-  integrity sha512-Rz7JVH3qD108UCdmIEiZvOBNljMt2nLFdbN8AXcDfn7xD9F5I2aCIsDVqBbXw21PsnxG0b7MfwtNF+zPS/NKUg==
+volar-service-prettier@0.0.72:
+  version "0.0.72"
+  resolved "https://registry.yarnpkg.com/volar-service-prettier/-/volar-service-prettier-0.0.72.tgz#0417791f481036021b79ba0d2e3987529bc306d2"
+  integrity sha512-7iIezRGGzOuW3HkcLx292kQ8LygWE/hg34PT+BN0S2am6CzOVJ7EQxPRTGaeg6merAh+NV1wMY9Whdc0lSmMiw==
   dependencies:
     vscode-uri "^3.0.8"
 
-volar-service-typescript-twoslash-queries@0.0.71:
-  version "0.0.71"
-  resolved "https://registry.yarnpkg.com/volar-service-typescript-twoslash-queries/-/volar-service-typescript-twoslash-queries-0.0.71.tgz#d86c1b38d1efd91055ab5ebae6bc72f9df70b1f4"
-  integrity sha512-9K2k72s4n7rV9s4bX0MyjbX9iBribvKZbBJKuEmTCZfeWJXs6Yh7bGpY4eoc7UufAjvpheBqwyZCOIPBvxCv0A==
+volar-service-typescript-twoslash-queries@0.0.72:
+  version "0.0.72"
+  resolved "https://registry.yarnpkg.com/volar-service-typescript-twoslash-queries/-/volar-service-typescript-twoslash-queries-0.0.72.tgz#a5ee1eedd318d972890de442353d44e0220237e6"
+  integrity sha512-8Xc6Z2HovFjfDarjp1dFpNAjyM+YAySGdkmY5XKqcpyCJ3JCmXQAA0osPFGi4ZVFTCM8VwHZJg5+Iu8ID1gdzg==
   dependencies:
     vscode-uri "^3.0.8"
 
-volar-service-typescript@0.0.71:
-  version "0.0.71"
-  resolved "https://registry.yarnpkg.com/volar-service-typescript/-/volar-service-typescript-0.0.71.tgz#e22553498e3a324d388653e7df631c67e160fc9d"
-  integrity sha512-yTtM/BVT6hoyEYnDtaCyAtNhdNeS/mhTTABlBOdw3NNiRBUin3IznFJpgfjer4c6RYopiPjjQjc9VFhxVl1mLw==
+volar-service-typescript@0.0.72:
+  version "0.0.72"
+  resolved "https://registry.yarnpkg.com/volar-service-typescript/-/volar-service-typescript-0.0.72.tgz#d7f4263da892066b3de941456d8a877b32e51cbe"
+  integrity sha512-DBXIuTv6ohNxf+Lj3eanvHm/89F1rHBh7y5eREg8dicyFFpNPeLVRp1ERbevCLgnH9H1J3bdHog3RtbqE7jfGw==
   dependencies:
     path-browserify "^1.0.1"
     semver "^7.6.2"
@@ -3108,13 +3108,13 @@ volar-service-typescript@0.0.71:
     vscode-nls "^5.2.0"
     vscode-uri "^3.0.8"
 
-volar-service-yaml@0.0.71:
-  version "0.0.71"
-  resolved "https://registry.yarnpkg.com/volar-service-yaml/-/volar-service-yaml-0.0.71.tgz#748c8a860391a9abe2fa3e7b6b113be0a6891364"
-  integrity sha512-qYGWGuVpUTnZGu5P/CR4KLK4aIR8RrcVnmfZ2eRcj9q/I8VZCoC5yy9FtEvfNvnDp4MU17yhdJcvpQPIqhJS2Q==
+volar-service-yaml@0.0.72:
+  version "0.0.72"
+  resolved "https://registry.yarnpkg.com/volar-service-yaml/-/volar-service-yaml-0.0.72.tgz#c6a33a62854571839a02b6b5d650dfdf3f289b96"
+  integrity sha512-iQCmTMNf/mIkxAV11CuOeFEoimiaWLNaMWkyBSBCKYe80V28eWhnRrwumMpWyo0xWt4BniUeZVFOc7+TSrON+g==
   dependencies:
     vscode-uri "^3.0.8"
-    yaml-language-server "~1.23.0"
+    yaml-language-server "~1.24.0"
 
 vscode-css-languageservice@^6.3.0:
   version "6.3.10"
@@ -3135,17 +3135,6 @@ vscode-html-languageservice@^5.3.0, vscode-html-languageservice@^5.6.2:
     vscode-languageserver-textdocument "^1.0.12"
     vscode-languageserver-types "^3.17.5"
     vscode-uri "^3.1.0"
-
-vscode-json-languageservice@4.1.8:
-  version "4.1.8"
-  resolved "https://registry.yarnpkg.com/vscode-json-languageservice/-/vscode-json-languageservice-4.1.8.tgz#397a39238d496e3e08a544a8b93df2cd13347d0c"
-  integrity sha512-0vSpg6Xd9hfV+eZAaYN63xVVMOTmJ4GgHxXnkLCh+9RsQBkWKIghzLhW2B9ebfG+LQQg8uLtsQ2aUKjTgE+QOg==
-  dependencies:
-    jsonc-parser "^3.0.0"
-    vscode-languageserver-textdocument "^1.0.1"
-    vscode-languageserver-types "^3.16.0"
-    vscode-nls "^5.0.0"
-    vscode-uri "^3.0.2"
 
 vscode-jsonrpc@10.0.2:
   version "10.0.2"
@@ -3178,12 +3167,12 @@ vscode-languageserver-textdocument@^1.0.1, vscode-languageserver-textdocument@^1
   resolved "https://registry.yarnpkg.com/vscode-languageserver-textdocument/-/vscode-languageserver-textdocument-1.0.16.tgz#10e752aa1deec8da4a4eb421669ad73a9bf69bc8"
   integrity sha512-qeNEuOi9a3qkqRf7Gfez2WL2VwlBTLCNekHBGO9kxPVUp9XuY15yfTJ9jwvOwKI0I2MhUUfZq95NSp+LK1CLQg==
 
-vscode-languageserver-types@3.17.5:
+vscode-languageserver-types@3.17.5, vscode-languageserver-types@~3.17.5:
   version "3.17.5"
   resolved "https://registry.yarnpkg.com/vscode-languageserver-types/-/vscode-languageserver-types-3.17.5.tgz#3273676f0cf2eab40b3f44d085acbb7f08a39d8a"
   integrity sha512-Ld1VelNuX9pdF39h2Hgaeb5hEZM2Z3jUrrMgWQAu82jMtZp7p3vJT3BzToKtZI7NgQssZje5o0zryOrhQvzQAg==
 
-vscode-languageserver-types@3.18.6, vscode-languageserver-types@^3.15.1, vscode-languageserver-types@^3.16.0, vscode-languageserver-types@^3.17.5:
+vscode-languageserver-types@3.18.6, vscode-languageserver-types@^3.15.1, vscode-languageserver-types@^3.17.5:
   version "3.18.6"
   resolved "https://registry.yarnpkg.com/vscode-languageserver-types/-/vscode-languageserver-types-3.18.6.tgz#32b34fa1a7da18480efa83a66649e1d9bda730eb"
   integrity sha512-DEDtik4YupS+nOg4JxqJ2H5ec/m4tTD9a5mGcBVGYkQKZQo1AIF3ZToiP8+A0kUzyhyqX5dMnPDEnhtmzts7GA==
@@ -3195,7 +3184,7 @@ vscode-languageserver@^9.0.0, vscode-languageserver@^9.0.1:
   dependencies:
     vscode-languageserver-protocol "3.17.5"
 
-vscode-nls@^5.0.0, vscode-nls@^5.2.0:
+vscode-nls@^5.2.0:
   version "5.2.0"
   resolved "https://registry.yarnpkg.com/vscode-nls/-/vscode-nls-5.2.0.tgz#3cb6893dd9bd695244d8a024bdf746eea665cc3f"
   integrity sha512-RAaHx7B14ZU04EU31pT+rKz2/zSl7xMsfIZuo8pd+KZO6PXtQmpevpq3vxvWNcrGbdmhM/rr5Uw5Mz+NBfhVng==
@@ -3266,21 +3255,22 @@ y18n@^5.0.5:
   resolved "https://registry.yarnpkg.com/y18n/-/y18n-5.0.8.tgz#7f4934d0f7ca8c56f95314939ddcd2dd91ce1d55"
   integrity sha512-0pfFzegeDWJHJIAmTLRP2DwHjdF5s7jo9tuztdQxAhINCdvS+3nGINqPd00AphqJR/0LhANUS6/+7SCb98YOfA==
 
-yaml-language-server@~1.23.0:
-  version "1.23.0"
-  resolved "https://registry.yarnpkg.com/yaml-language-server/-/yaml-language-server-1.23.0.tgz#852ac3192437e55d6c31a7c30d979dd97e2dd9c6"
-  integrity sha512-3qVyCOexLCWw06PQa5kRPwvMWMZ/eZeCRWUvgD6a0OkqL/4iCnxy2WumbWifa937Uo5xhyWJ0uxlU39ljhNh7A==
+yaml-language-server@~1.24.0:
+  version "1.24.0"
+  resolved "https://registry.yarnpkg.com/yaml-language-server/-/yaml-language-server-1.24.0.tgz#48493b9353bf836e320e92005785a42208b48da3"
+  integrity sha512-+HGcwu4M7IC+UDhDZScTZR8qsl2MMj/X1E5e83QcWzWn2pctj0fv8HHdrHHcbc1KB3CuRPJ4gc1Nm36D0iCu0g==
   dependencies:
     "@vscode/l10n" "^0.0.18"
     ajv "^8.17.1"
     ajv-draft-04 "^1.0.0"
     ajv-i18n "^4.2.0"
+    jsonc-parser "^3.3.1"
+    picomatch "^4.0.4"
     prettier "^3.8.1"
     request-light "^0.5.7"
-    vscode-json-languageservice "4.1.8"
     vscode-languageserver "^9.0.0"
     vscode-languageserver-textdocument "^1.0.1"
-    vscode-languageserver-types "^3.16.0"
+    vscode-languageserver-types "~3.17.5"
     vscode-uri "^3.0.2"
     yaml "2.8.3"
 
@@ -3295,9 +3285,9 @@ yaml@^2.8.3, yaml@^2.9.1:
   integrity sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==
 
 yargs-parser@^22.0.0:
-  version "22.0.0"
-  resolved "https://registry.yarnpkg.com/yargs-parser/-/yargs-parser-22.0.0.tgz#87b82094051b0567717346ecd00fd14804b357c8"
-  integrity sha512-rwu/ClNdSMpkSrUb+d6BRsSkLUq1fmfsY6TOpYzTwvwkg1/NRG85KBy3kq++A8LKQwX6lsu+aWad+2khvuXrqw==
+  version "22.0.1"
+  resolved "https://registry.yarnpkg.com/yargs-parser/-/yargs-parser-22.0.1.tgz#5cdb7e15335e4d6f0cc31e5c5b0bbc220bd81547"
+  integrity sha512-gkUDz4TQOR0uDZku22nSnyeaCEpfoKlTKLGH1T5dpNU25rDX185GjC0y2xupfLAX0V+cxwjAoqREmh9XWqv5vQ==
 
 yargs@^18.2.0:
   version "18.2.1"
